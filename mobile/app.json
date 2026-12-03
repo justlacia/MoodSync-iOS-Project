@@ -33,7 +33,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#FAF8F4",
+        "backgroundColor": "#07090D",
         "foregroundImage": "./assets/icon.png"
       },
       "permissions": [

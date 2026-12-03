@@ -109,13 +109,16 @@ body {
   width: 58px;
   height: 58px;
   border-radius: 18px;
-  background: linear-gradient(135deg, var(--brand), #ff9248);
+  background: #07090d;
   color: #ffffff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 12px;
-  box-shadow: 0 10px 26px rgba(255, 98, 66, 0.35);
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: 0 10px 26px rgba(56, 189, 248, 0.28);
 }
 
 .auth-brand h1 {
@@ -350,18 +353,28 @@ select:focus {
   width: 38px;
   height: 38px;
   border-radius: 12px;
-  background: linear-gradient(135deg, var(--brand), #ff9248);
+  background: #07090d;
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid rgba(56, 189, 248, 0.24);
 }
 
 .logo-mark.sm {
   width: 30px;
   height: 30px;
   border-radius: 9px;
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .logo-title {
